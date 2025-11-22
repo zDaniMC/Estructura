@@ -5,7 +5,7 @@ import java.awt.*;
 import java.util.Stack;
 import java.util.List;
 import java.util.ArrayList;
-
+//clase estudiante
 public class ClienteEstudiante extends JFrame {
     private JLabel lblPregunta;
     private JRadioButton[] opcionesBtn;
