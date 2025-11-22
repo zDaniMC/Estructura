@@ -55,7 +55,7 @@ public class ClienteEstudiante extends JFrame {
         cargarPreguntas();
         mostrarPregunta(listaPreguntas.get(0));
     }
-
+// En este apartado se cargan las preguntas 
     private void cargarPreguntas() {
         listaPreguntas = new ArrayList<>();
 
