@@ -6,7 +6,7 @@ package com.mycompany.pi_e;
 import javax.swing.*;
 import java.awt.*;
 import java.util.*;
-
+//En esta parte realizamos la ventana preguntas. KEVIN SANTANA MARULANDA 230232022
 public class VentanaPreguntas extends JFrame {
     private ArrayList<Pregunta> listaPreguntas;
     private int indiceActual = 0;
